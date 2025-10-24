@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>助学金申请流程</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        /* 基础样式 */
+        body{
+            margin:0;
+            font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+            background:#f8f9fa;
+            color:#333;
+        }
+        .container{
+            max-width:960px;
+            margin:0 auto;
+            padding:20px;
+        }
+        h1{
+            text-align:center;
+            color:#2c3e50;
+            margin-bottom:30px;
+        }
+        .step{
+            background:#fff;
+            border-radius:8px;
+            box-shadow:0 2px 6px rgba(0,0,0,0.1);
+            margin-bottom:20px;
+            overflow:hidden;
+            transition:all .3s;
+        }
+        .step:hover{
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        }
+        .step-header{
+            display:flex;
+            align-items:center;
+            padding:15px 20px;
+            background:#3498db;
+            color:#fff;
+            cursor:pointer;
+        }
+        .step-header:hover{
+            background:#2980b9;
+        }
+        .step-header .icon{
+            font-size:24px;
+            margin-right:12px;
+        }
+        .step-header .title{
+            flex:1;
+            font-size:18px;
+            font-weight:600;
+        }
+        .step-header .toggle{
+            font-size:20px;
+            transition:transform .3s;
+        }
+        .step-content{
+            display:none;
+            padding:15px 20px;
+            line-height:1.6;
+        }
+        .step-content ul{
+            padding-left:20px;
+        }
+        .step-content li{
+            margin-bottom:8px;
+        }
+        .active .step-content{
+            display:block;
+        }
+        .active .toggle{
+            transform:rotate(180deg);
+        }
+        /* 响应式 */
+        @media (max-width:600px){
+            .step-header{
+                flex-direction:column;
+                align-items:flex-start;
+            }
+            .step-header .icon{
+                margin-bottom:8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>助学金申请流程</h1>
+
+    <!-- 步骤 1 -->
+    <div class="step" id="step1">
+        <div class="step-header" onclick="toggleStep('step1')">
+            <div class="icon">🖨️</div>
+            <div class="title">1、打印文件</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <ul>
+                <li>打印《助学金申请表》</li>
+                <li>打印《收条》</li>
+                <li>参考提供的样例，按要求填写申请表</li>
+            </ul>
+
+  <!-- Word 文档下载链接 -->
+    <p>
+        <a href="C:\Users\babik\Desktop\25年邢台助学\助学金申请材料\助学金申请表.docx"
+           download
+           style="color:#3498db;text-decoration:none;font-weight:bold;">
+            📄 下载《助学金申请表》（Word 文件）
+        </a>
+    </p>
+
+        </div>
+    </div>
+
+    <!-- 步骤 2 -->
+    <div class="step" id="step2">
+        <div class="step-header" onclick="toggleStep('step2')">
+            <div class="icon">📸</div>
+            <div class="title">2、拍照</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <ul>
+                <li>家庭合影 1 张</li>
+                <li>孩子照片 1 张</li>
+                <li>房屋照 3 张</li>
+                <li>家长和孩子身份证正面1张</li>
+                <li>家长和孩子身份证反面1张</li>
+                <li>关系证明（户口本或出生证明）</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 步骤 3 -->
+    <div class="step" id="step3">
+        <div class="step-header" onclick="toggleStep('step3')">
+            <div class="icon">📤</div>
+            <div class="title">3、发送电子版</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <p>将步骤 1、2 中的所有材料拍照后，单独通过微信发送给 <strong>李玲玲</strong>。</p>
+            <p>基金会收到后会进行审核，审核通过后即会打款。</p>
+        </div>
+    </div>
+
+    <!-- 步骤 4 -->
+    <div class="step" id="step5">
+        <div class="step-header" onclick="toggleStep('step5')">
+            <div class="icon">🖊️</div>
+            <div class="title">4、填写收条</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <p>收到款项后，家长填写《收条》，需填：</p>
+            <ul>
+                <li>孩子姓名</li>
+                <li>家长签名，并按手印</li>
+                <li>收款日期</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 步骤 5 -->
+    <div class="step" id="step6">
+        <div class="step-header" onclick="toggleStep('step6')">
+            <div class="icon">📦</div>
+            <div class="title">5、纸质材料寄送</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <ul>
+    <p>将《助学金申请表》、《收条》的纸质文件提交</p>
+       
+ <li>北小庄小学：交给班主任老师，由学校统一邮寄。</li>
+                <li>西黄村、马河小学：可自行凑在一起或单独邮寄给 <strong>孔春霞</strong>。</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 步骤 6 -->
+    <div class="step" id="step7">
+        <div class="step-header" onclick="toggleStep('step7')">
+            <div class="icon">📚</div>
+            <div class="title">6、存档结束</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <p>所有纸质材料寄送至基金会后完成存档，整个流程结束。</p>
+        </div>
+    </div>
+
+    <!-- 温馨提示 -->
+    <div class="step" id="tip">
+        <div class="step-header" onclick="toggleStep('tip')">
+            <div class="icon">⚠️</div>
+            <div class="title">温馨提示</div>
+            <div class="toggle">▼</div>
+        </div>
+        <div class="step-content">
+            <p>为避免二次打印，建议家长一次性将《助学金申请表》与《收条》一起打印，完成后直接提交纸质版。</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    // 折叠/展开步骤
+    function toggleStep(id){
+        const el = document.getElementById(id);
+        el.classList.toggle('active');
+    }
+</script>
+
+</body>
+</html>
